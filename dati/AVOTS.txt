@@ -1,0 +1,11 @@
+Lejupielādētais avots: https://ourworldindata.org/metals-minerals
+Lejupielādes datums: 28.11.2026
+
+Producer: United States Geological Survey  
+License: CC0 1.0 (https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release) 
+
+Producer: United States Geological Survey  
+License: Public domain (https://www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-and-material-commodities)  
+
+Producer: British Geological Survey
+License: © Natural Environment Research Council (NERC) and/or the authority that commissioned the work (https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/)  
