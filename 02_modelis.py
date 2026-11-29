@@ -11,15 +11,15 @@ df = df[df["Entity"] != "World"]
 df = df.sort_values(["Entity", "Year"])
 
 # Aprēķina izmaiņu vara ražošanā kopš iepriekšējā gada un atcerās nākamā gada apjomu katrai valstij, pēc tam atmetot rindas ar tukšām vērtībām.
-df["izmaina"] = df.groupby("Entity")["Copper production"].diff()
+df["Change since last year"] = df.groupby("Entity")["Copper production"].diff()
 df["nakamgad"] = df.groupby("Entity")["Copper production"].shift(-1)
-df = df.dropna(subset=["izmaina", "nakamgad"])
+df = df.dropna(subset=["Change since last year", "nakamgad"])
 
 # 1, ja nākamgad saražos vairāk nekā šogad, citādi 0.
 df["pieaugums"] = (df["nakamgad"] > df["Copper production"]).astype(int)
 
 # Izvēlas kolonnas x, kuras modelis izmantos lai minētu kolonnu y.
-X = df[["Year", "Copper production", "izmaina"]]
+X = df[["Year", "Copper production", "Change since last year"]]
 y = df["pieaugums"]
 
 # Sadala datu apjomu: 80% treniņam un 20% testēšanai.
